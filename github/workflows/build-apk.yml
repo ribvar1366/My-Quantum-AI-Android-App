@@ -1,5 +1,5 @@
 
-name: Build Quantum AI APK
+name:.github/workflows/build-apk.yml
 
 on:
   workflow_dispatch:
