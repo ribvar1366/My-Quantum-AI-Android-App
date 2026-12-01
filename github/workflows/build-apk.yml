@@ -1,11 +1,7 @@
-
-name:.github/workflows/build-apk.yml
+name: Build Quantum AI APK
 
 on:
   workflow_dispatch:
-  push:
-    paths:
-      - 'QuantumAI-Android-Project.zip'
 
 permissions:
   contents: read
